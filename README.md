@@ -16,7 +16,7 @@ You need Root and Vector installed
 You can get rooted smartphones at nolimits
 
 #### You need:
-Root
+Root (You can get rooted smartphones at [nolimits](https://nolimits-smartphones.bigcartel.com))
 
 Zygisk
 
