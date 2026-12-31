@@ -4,6 +4,9 @@
 
 #### You need:
 Root
-Vector (Successor of LSPosed)
+
 Zygisk
-Install 
+
+Vector (Successor of LSPosed)
+
+Install the Payback 3 module.apk
