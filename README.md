@@ -2,15 +2,15 @@
 
 ### This mod works with MULTIPLAYER games.
 
-• Player speed
-• All weapons
-• Fire rate
-• spawn cars
-• teleport
-• Vehicle speed
-• Destroy all cars
-• Ad's disabled
-• Much much more
+• Player speed <br/>
+• All weapons <br/>
+• Fire rate <br/>
+• spawn cars <br/>
+• teleport <br/>
+• Vehicle speed <br/>
+• Destroy all cars <br/>
+• Ad's disabled <br/>
+• Much much more <br/>
 
 You need Root and Vector installed
 You can get rooted smartphones at nolimits
@@ -22,4 +22,4 @@ Zygisk
 
 Vector (Successor of LSPosed)
 
-Install the Payback 3 Vector module.apk
+Install the Payback 3 Vector module.apk from the releases, then open Payback 3 and tap the dark icon.
