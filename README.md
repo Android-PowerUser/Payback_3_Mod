@@ -23,3 +23,5 @@ Zygisk
 Vector (Successor of LSPosed)
 
 Install the Payback 3 Vector module.apk from the releases, then open Payback 3 and tap the dark icon.
+
+Work with 3.0.6
